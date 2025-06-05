@@ -9,7 +9,6 @@
   />
   <p>
 
-##  Table of contents
 * ###  Project intro
 * ###  Design
 * ###  Coding
