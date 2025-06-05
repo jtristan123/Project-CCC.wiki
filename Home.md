@@ -15,6 +15,8 @@
 * ###  Design
 * ###  Coding
 * ###  Training a model (TensorflowLite)
+the train was proform on a locl pc using vscode WSL unbutu all files are prodive in the github link
+[training files ](https://github.com/jtristan123/Train_TFLite_model)
 * ###  Testing
 * ### HW accelerator (Google Coral)  
   </p>
