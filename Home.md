@@ -17,6 +17,7 @@
 * ###  Training a custom model (TensorflowLite)
 The model was trained locally using VS Code with WSL (Ubuntu). All training files are provided in the linked GitHub repository.
 [training files ](https://github.com/jtristan123/Train_TFLite_model)
+* [Training](https://github.com/jtristan123/Project-CCC/wiki/Testing)
 * ###  Testing
 * ### HW accelerator (Google Coral)  
   </p>
@@ -24,6 +25,6 @@ The model was trained locally using VS Code with WSL (Ubuntu). All training file
 
 * [Design](https://github.com/jtristan123/Project-CCC/wiki/design)
 * [Test](https://github.com/jtristan123/Project-CCC/wiki/Testing)
-* [Training](https://github.com/jtristan123/Project-CCC/wiki/Testing)
+
 
 
