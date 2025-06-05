@@ -5,7 +5,7 @@
   <img 
     src="https://github.com/user-attachments/assets/57064fad-9244-4860-af7b-b79b4415d99c"
     alt="Descriptive alt text" 
-    style="float: right; margin: -10 -10 1em 1em;"
+    style="float: right; margin: 0 0 1em 1em;"
     align="right"
   />
   <p>
