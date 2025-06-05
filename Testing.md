@@ -1,1 +1,2 @@
-testing
+The model was trained locally using VS Code with WSL (Ubuntu). All training files are provided in the linked GitHub repository.
+[Training files for local pc](https://github.com/jtristan123/Train_TFLite_model)
