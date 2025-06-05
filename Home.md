@@ -1,10 +1,11 @@
 # Welcome to the Project CCC wiki!
-![Untitled](https://github.com/user-attachments/assets/30720cd9-9bc6-4d7a-a3dc-91de5840aff2)
+![Untitled2](https://github.com/user-attachments/assets/a9f3cc4c-93eb-4b2f-9f34-9e56f8a83dac)
+
 <div style="overflow: auto;">
   <img 
-    src="https://github.com/user-attachments/assets/57064fad-9244-4860-af7b-b79b4415d99c" 
+    src="https://github.com/user-attachments/assets/57064fad-9244-4860-af7b-b79b4415d99c"
     alt="Descriptive alt text" 
-    style="float: right; margin: 0 0 1em 1em;"
+    style="float: right; margin: -10 -10 1em 1em;"
     align="right"
   />
   <p>
