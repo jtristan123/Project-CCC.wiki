@@ -12,7 +12,7 @@
   <p>
 
 * ###  Project intro
-* ###  Design
+* ### [Design](https://github.com/jtristan123/Project-CCC/wiki/design)
 > I explain the design features and from protying to final form to make your own
 * ###  Coding
 * ###  Training a custom model (TensorflowLite)
@@ -25,7 +25,7 @@
   </p>
 </div>
 
-* [Design](https://github.com/jtristan123/Project-CCC/wiki/design)
+
 * [Test](https://github.com/jtristan123/Project-CCC/wiki/Testing)
 
 
