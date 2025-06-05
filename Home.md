@@ -14,7 +14,7 @@
 * ###  Project intro
 * ###  Design
 * ###  Coding
-* ###  Training a model (TensorflowLite)
+* ###  Training a custom model (TensorflowLite)
 The model was trained locally using VS Code with WSL (Ubuntu). All training files are provided in the linked GitHub repository.
 [training files ](https://github.com/jtristan123/Train_TFLite_model)
 * ###  Testing
