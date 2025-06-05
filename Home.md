@@ -13,6 +13,7 @@
 
 * ###  Project intro
 * ###  Design
+> I explain the design features and from protying to final form to make your own
 * ###  Coding
 * ###  Training a custom model (TensorflowLite)
 > The model was trained locally using VS Code with WSL (Ubuntu). All training files are provided in the linked GitHub repository.
