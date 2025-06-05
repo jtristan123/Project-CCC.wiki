@@ -11,8 +11,14 @@
   />
   <p>
 
-* ###  Project intro
-* ### [Design](https://github.com/jtristan123/Project-CCC/wiki/design)
+###  Project intro
+### [Design](https://github.com/jtristan123/Project-CCC/wiki/design)
+
+### <a href="https://github.com/jtristan123/Project-CCC/wiki/design" style="color: green;">Design</a>
+
+<span style="color: green;">design</span>
+
+
 > I explain the design features and from protying to final form to make your own
 * ###  Coding
 * ###  Training a custom model (TensorflowLite)
