@@ -1,8 +1,8 @@
 Welcome to the Project-CCC wiki!
 # ECE-410-CCC-code
 ### Table of contents
-[Design](https://github.com/jtristan123/Project-CCC/wiki/design)
-[Testing](https://github.com/jtristan123/Project-CCC/wiki/Testing)
+* [Design](https://github.com/jtristan123/Project-CCC/wiki/design)
+* [Testing](https://github.com/jtristan123/Project-CCC/wiki/Testing)
 
 
 <p align="center">
