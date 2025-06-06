@@ -22,10 +22,11 @@
 > Click below for more info on how to train a custom model
 > [Setting up and training page](https://github.com/jtristan123/Project-CCC/wiki/Testing)
 * ###  Testing
-* ### HW accelerator (Google Coral)  
+* [HW accelerator (Google Coral)](https://github.com/jtristan123/Project-CCC/wiki/HW-accelerator-(Google-Coral))  
   </p>
 </div>
-
+### [HW accelerator (Google Coral)](https://github.com/jtristan123/Project-CCC/wiki/HW-accelerator-(Google-Coral)) 
+> click to learn about setting up Google Coral for 7 - 10x performance! 
 
 * [Test](https://github.com/jtristan123/Project-CCC/wiki/Testing)
 
