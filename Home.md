@@ -16,7 +16,7 @@
 
 > This page walks through the design features of the project, from early prototyping stages to the final form. It serves as a reference for anyone looking to understand the design process or create their own version.
 * ###  Coding
-* ###  Training a custom model (TensorflowLite)
+###  Training a custom model (TensorflowLite)
 > The model was trained locally using VS Code with WSL (Ubuntu). All training files are provided in the linked GitHub repository.
 > [(Training repo)](https://github.com/jtristan123/Train_TFLite_model)
 > Click below for more info on how to train a custom model
