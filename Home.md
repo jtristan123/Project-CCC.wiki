@@ -25,8 +25,11 @@
 * [HW accelerator (Google Coral)](https://github.com/jtristan123/Project-CCC/wiki/HW-accelerator-(Google-Coral))  
   </p>
 </div>
+
 ### [HW accelerator (Google Coral)](https://github.com/jtristan123/Project-CCC/wiki/HW-accelerator-(Google-Coral)) 
 > click to learn about setting up Google Coral for 7 - 10x performance! 
+>
+>[HW accelerator (Google Coral)](https://github.com/jtristan123/Project-CCC/wiki/HW-accelerator-(Google-Coral)) 
 
 * [Test](https://github.com/jtristan123/Project-CCC/wiki/Testing)
 
