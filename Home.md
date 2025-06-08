@@ -26,7 +26,7 @@
 > Click below for more info on how to train a custom model
 > [Setting up and training page](https://github.com/jtristan123/Project-CCC/wiki/Testing)
 
-###  Testing
+### [Testing](https://github.com/jtristan123/Project-CCC/wiki/trials)
 >testing coming soon\
 >[Test](https://github.com/jtristan123/Project-CCC/wiki/Testing)
 >
