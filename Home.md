@@ -15,7 +15,8 @@
 ### [Design](https://github.com/jtristan123/Project-CCC/wiki/design)
 
 > This page walks through the design features of the project, from early prototyping stages to the final form. It serves as a reference for anyone looking to understand the design process or create their own version.
-###  Coding
+
+###[Code](https://github.com/jtristan123/Project-CCC/wiki/Code)
 > coming soon
 > 
 >
