@@ -38,6 +38,13 @@
 >[HW accelerator (Google Coral)](https://github.com/jtristan123/Project-CCC/wiki/HW-accelerator-(Google-Coral))<br> 
 > 
 
+<table align="right" width="35%">
+<tr><td>
 
+> ⚠️ **Caution** <br>
+> colab runs python 3.11 not 3.9 
+> create a python 3.9 venv<br>
+> train models on a local pc using CPU using transfer learning
+</td></tr></table>
 
 
