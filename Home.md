@@ -19,7 +19,7 @@
 > coming soon
 > 
 >
-###  Training a custom model (TensorflowLite)
+### [Training](https://github.com/jtristan123/Project-CCC/wiki/Testing)
 > The model was trained locally using VS Code with WSL (Ubuntu). All training files are provided in the linked GitHub repository.
 > [(Training repo)](https://github.com/jtristan123/Train_TFLite_model)
 > Click below for more info on how to train a custom model
