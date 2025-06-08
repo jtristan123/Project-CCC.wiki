@@ -3,14 +3,15 @@ here goes stuff about TPU and stuff
 <table align="right" width="35%">
 <tr><td>
 
->⚠️ **Caution**
-> colab runs python 3.11 not 3.9   
-> create a python 3.9 venv
+> ⚠️ **Caution** <br>
+> colab runs python 3.11 not 3.9 
+> create a python 3.9 venv<br>
 > train models on a local pc using CPU using transfer learning
 </td></tr></table>
 
 <br></br>
-
+<br></br>
+<br></br>
 ## Tech specs
 
 <div style="overflow: auto;">
