@@ -20,11 +20,11 @@
 > coming soon
 > 
 >
-### [Training](https://github.com/jtristan123/Project-CCC/wiki/Testing)
+### [Training](https://github.com/jtristan123/Project-CCC/wiki/Training-the-custom-model)
 > The model was trained locally using VS Code with WSL (Ubuntu). All training files are provided in the linked GitHub repository.
 > [(Training repo)](https://github.com/jtristan123/Train_TFLite_model)
 > Click below for more info on how to train a custom model
-> [Setting up and training page](https://github.com/jtristan123/Project-CCC/wiki/Testing)
+> [Setting up and training page](https://github.com/jtristan123/Project-CCC/wiki/Training-the-custom-model)
 
 ### [Testing](https://github.com/jtristan123/Project-CCC/wiki/trials)
 >testing coming soon\
