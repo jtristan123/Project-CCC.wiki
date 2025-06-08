@@ -10,7 +10,6 @@ here goes stuff about TPU and stuff
 <br></br>
 
 ## Tech specs
-[Google Coral datasheet](https://coral.ai/docs/accelerator/datasheet/)
 
 <div style="overflow: auto;">
   <img 
@@ -21,4 +20,4 @@ here goes stuff about TPU and stuff
   />
   <p>
 
-![coral tech](https://github.com/user-attachments/assets/3eeeedd6-ca27-4abe-8b93-7121aee24ea3)
+![coral tech](https://github.com/user-attachments/assets/e700612a-b2c5-488a-a302-dc320a192a9f)
