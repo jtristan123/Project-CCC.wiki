@@ -3,8 +3,10 @@ here goes stuff about TPU and stuff
 <table align="right" width="35%">
 <tr><td>
 
-> 💡 **Quick tip**  
-> Stash before you switch branches to avoid “would be overwritten” errors
+>⚠️ **Caution**
+> colab runs python 3.11 not 3.9   
+> create a python 3.9 venv
+> train models on a local pc using CPU using transfer learning
 </td></tr></table>
 
 <br></br>
