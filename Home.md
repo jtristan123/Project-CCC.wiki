@@ -28,7 +28,7 @@
 
 ### [Testing](https://github.com/jtristan123/Project-CCC/wiki/trials)
 >testing coming soon\
->[Test](https://github.com/jtristan123/Project-CCC/wiki/Testing)
+>[Test](https://github.com/jtristan123/Project-CCC/wiki/trials)
 >
   </p>
 </div>
